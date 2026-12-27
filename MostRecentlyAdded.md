@@ -7,6 +7,9 @@ tags: recent,current,new,most,recently,added
 
 ### The most recently added recipes that we've added to the site...
 
+#### December 26th, 2026
+* [Hot Chocolate Bread Pudding]({{site.github.url}}/Desserts/HotChocolateBreadPudding/index.html)
+
 #### November 1st, 2026
 * [Slow Cooker Mexican Lasagna](https://www.kroger.com/r/slow-cooker-mexican-lasagna-recipe/202768)
 * [Cranberry Sauerkraut Meatballs](https://www.tasteofhome.com/recipes/cranberry-sauerkraut-meatballs/)

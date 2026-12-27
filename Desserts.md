@@ -52,6 +52,7 @@ tags: dessert,desserts
 
 #### Puddings
 * [Cocoa Vanilla Pudding]({{site.github.url}}/Desserts/CocoaVanillaPudding/index.html)
+* [Hot Chocolate Bread Pudding]({{site.github.url}}/Desserts/HotChocolateBreadPudding/index.html)
 
 #### Pumpkin
 * [Slow Cooker Pumpkin Apple Dessert]({{site.github.url}}/Desserts/SlowCookerPumpkinAppleDessert/index.html)
